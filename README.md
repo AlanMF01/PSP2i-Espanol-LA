@@ -14,7 +14,15 @@
 </p>
 
 ---
+## 💙 Thank you, Infinity Translation Team
 
+**This translation exists because of you.**
+
+The **Infinity Translation Team** poured their time, talent and a great deal of love into translating this game from Japanese to English, opening the door for players all over the world.
+
+Everything you see here is built on their work. Without their effort, this project would never have been possible.
+
+---
 ## 💙 Gracias, Infinity Translation Team
 
 **Esta traducción existe gracias a ustedes.**
