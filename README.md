@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="imagenes/01_portada.png" alt="Phantasy Star Portable 2 Infinity - Traducción al español latino" width="850">
+  <img width="800" alt="logo_800_transparente" src="https://github.com/user-attachments/assets/08403e39-e708-4ba3-a92a-26d13c954194" />
 </p>
 
-<h1 align="center">Phantasy Star Portable 2 Infinity</h1>
+<h1 align="center">Phantasy Star Portable 2 Infinity Español LA</h1>
 
 <p align="center">
   <b>Traducción al español latino · Versión 1</b><br>
