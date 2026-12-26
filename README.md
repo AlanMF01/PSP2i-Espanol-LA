@@ -72,7 +72,7 @@ Los nombres de muchas armas y objetos se quedaron en inglés a propósito.
 | **Juego original** | Tu propia copia **japonesa** en `.iso`, sin modificar (NPJH-50332) |
 | **Parche en inglés** | La **v2** del Infinity Translation Team, disponible en los foros de GBAtemp |
 | **Programa** | xdelta UI |
-| **Parche en español** | `PSP2i_Espanol_LA_v1.zip`, en [Releases](../../releases/latest) |
+| **Parche en español** | `PSP2i_Espanol_LA_v1.rar`, en [Releases](../../releases/latest) |
 
 > [!IMPORTANT]
 > Este parche **no incluye el juego**.
@@ -81,7 +81,7 @@ Los nombres de muchas armas y objetos se quedaron en inglés a propósito.
 
 1. Aplica el parche en **inglés v2** a tu ISO japonesa.
 2. Comprueba que la ISO en inglés pese **1,735,034,880 bytes**.
-3. Descarga y descomprime `PSP2i_Espanol_LA_v1.zip`.
+3. Descarga y descomprime `PSP2i_Espanol_LA_v1.rar`.
 4. Con xdelta UI, aplica `PSP2i_Espanol_LA_v1.xdelta` a la ISO **en inglés**.
 5. Copia la carpeta `NPJH50332DL` dentro de `PSP/SAVEDATA` para tener las misiones descargables en español.
 6. ¡A jugar! 🎉
